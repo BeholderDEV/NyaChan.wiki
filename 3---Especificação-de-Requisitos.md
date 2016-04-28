@@ -8,16 +8,29 @@
  * O _software_ deve permitir o cadastro de usuário (sendo ele opcional para a maioria das funcionalidades do site)
  * O _software_ deve permitir ao usuário, criar uma página de perfil com suas últimas interações no site (_threads_ criadas e comentadas)
  * O _software_ deve permitir ao usuário postar _threads_ definindo sua(s) tag(s) e imagem(ns) inicial(is)
- * O _software_ deve permitir o _download_ de todas as imagens que fazem parte de um "album inicial"
+ * O _software_ deve permitir o _download_ de todas as imagens que fazem parte de um "álbum inicial"
  * O _software_ deve permitir ao usuário fazer comentários com texto e/ou imagem relacionados a uma _thread_ (o usuário pode utilizar sua identificação ou anonimamente)
  * O _software_ deve conter "comandos" que quando digitados em um comentário, realizam ações sobre o texto (_spoiler_, citação) 
  * O _software_ deve permitir que o usuário somente faça comentários em _threads_ existentes
  * O _software_ deve permitir citar outros comentários a partir de um identificador único de cada comentário
- * O _software_ deve permitir ao usuário marcar uma parte do comentário ou imagem como _spoiler_, escondendo-a, e para visualizar o conteúdo é necessario ao leitor efetuar determinada ação com o mouse
+ * O _software_ deve permitir ao usuário marcar uma parte do comentário ou imagem como _spoiler_, escondendo-a, e para visualizar o conteúdo é necessário ao leitor efetuar determinada ação com o mouse
  * O _software_ deve permitir ao usuário cadastrado receber notificações das _threads_ marcadas
  * O _software_ deve permitir ao usuário cadastrado modificar o tema do site (CSS ou temas prontos)
 
+
 ## 3.2 Requisitos Não Funcionais
+ 1. O _software_ deve executar nos navegadores Chrome(30), Firefox(25), Opera(12)
+ * O _software_ deve ser desenvolvido com arquitetura em camadas (MVC)
+ * O _software_ deve ser desenvolvido utilizando somente com tecnologia _Open Source_ 
+ * O _software_ deve ter seu CSS desenvolvido utilizando o _framework_ Bootstrap como base
+ * O _software_ deve ter seu banco de dados gerenciado pelo MongoDB
+ * O _software_ deve ter seu servidor implementado utilizando Node.js
+ * O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão SHA2
+ * O _software_ deve validar as postagens dos usuários através do reCAPTCHA
 
 ## 3.3 Regras de Negócios
-
+ 1. O _software_ não deve permitir postagens em _threads_ fechadas
+ * O _software_ deve garantir que o usuário marque ao menos uma _tag_ ao abrir uma _thread_
+ * O _software_ deve deletar as _threads_ que estiverem armazenadas por mais de duas semanas
+ * O _software_ não deve permitir que usuários banidos façam postagens
+ * O _software_ apenas deve permitir postagens do mesmo usuário a cada 30 segundos
