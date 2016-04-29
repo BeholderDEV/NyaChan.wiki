@@ -22,12 +22,12 @@
  1. O _software_ deve executar nos navegadores Chrome(30), Firefox(25), Opera(12)
  * O _software_ deve ser desenvolvido com arquitetura em camadas (MVC)
  * O _software_ deve ser desenvolvido utilizando somente com tecnologia _Open Source_ 
- * O _software_ deve ter seu CSS desenvolvido utilizando o _framework_ Bootstrap como base
- * O _software_ deve ter seu banco de dados gerenciado pelo MongoDB
- * O _software_ deve ter seu servidor implementado utilizando Node.js
- * O _software_ deve ter sua interface implementada utilizando AngularJS
- * O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão SHA2
- * O _software_ deve validar as postagens dos usuários através do reCAPTCHA
+ * O _software_ deve ter seu CSS desenvolvido utilizando o _framework_ __Bootstrap__ como base
+ * O _software_ deve ter seu banco de dados gerenciado pelo __MongoDB__
+ * O _software_ deve ter seu servidor implementado utilizando __Node.js__
+ * O _software_ deve ter sua interface implementada utilizando __AngularJS__
+ * O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão __SHA2__
+ * O _software_ deve validar as postagens dos usuários através do __reCAPTCHA__
 
 ## 3.3 Regras de Negócios
  1. O _software_ não deve permitir postagens em _threads_ fechadas
