@@ -2,8 +2,13 @@
 
 | Funcionalidade| Atalho        |
 | ------------- |---------------|
-| Próxima página      | CTRL+N  |
-| Pagina Anterior      | CTRL+B |
+| Próxima Página      | N  |
+| Pagina Anterior      | B |
+| Ativar Atualização Automática     | A |
+| Resposta Rápida    | Q |
+| Atualizar     | R |
+| Ativar BookMark à _thread_    | W |
+| Modo Catálogo  | C |
 
 ## Poderes de Administrador
 
