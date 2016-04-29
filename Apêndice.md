@@ -14,7 +14,7 @@
 
  * Deletar _threads_
  * Deletar postagens
- * Banir usuários de acordo com as [politicas de uso] estabelecidas 
+ * Banir usuários de acordo com as [politicas de uso](https://github.com/BeholderDEV/nya-chan/wiki/Pol%C3%ADticas-de-Uso) estabelecidas 
  * Alterar _tags_ de threads
 
 ## Tags
