@@ -25,6 +25,7 @@
  * O _software_ deve ter seu CSS desenvolvido utilizando o _framework_ Bootstrap como base
  * O _software_ deve ter seu banco de dados gerenciado pelo MongoDB
  * O _software_ deve ter seu servidor implementado utilizando Node.js
+ * O _software_ deve ter sua interface implementada utilizando AngularJS
  * O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão SHA2
  * O _software_ deve validar as postagens dos usuários através do reCAPTCHA
 
