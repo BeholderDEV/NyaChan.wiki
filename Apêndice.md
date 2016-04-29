@@ -14,10 +14,18 @@
 
 ## Tags
 
-| Nome   | Descrição      |
-| -------|----------------|
-| a      | Anime e Mangá  |
-| v      | Vídeo Games    |
+| Nome   | Descrição            |
+| -------|----------------------|
+| a      | Anime & Manga        |
+| b      | Random               |
+| c      | Comics & Cartoons    |
+| g      | Gif & Webm           |
+| h      | History & Humanities |
+| m      | Music                |
+| p      | Politically Incorrect|
+| t      | Technology           |
+| tv     | Television & Film    |
+| v      | Video Games          |
 
 
 ## Glossário
