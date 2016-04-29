@@ -1,7 +1,7 @@
 ## Tabela de Atalhos
 
 | Funcionalidade| Atalho        |
-| ------------- |---------------|
+| ------------- |:---------------:|
 | Próxima Página      | N  |
 | Pagina Anterior      | B |
 | Ativar Atualização Automática     | A |
