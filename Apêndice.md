@@ -14,7 +14,7 @@
 
  * Deletar _threads_
  * Deletar postagens
- * Banir usuários de acordo com as regras de uso estabelecidas 
+ * Banir usuários de acordo com as [politicas de uso] estabelecidas 
  * Alterar _tags_ de threads
 
 ## Tags
