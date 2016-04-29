@@ -15,5 +15,7 @@
 ## Glossário
 
 __Banimento__:
+
 __Thread__:
+
 __Tag__:
