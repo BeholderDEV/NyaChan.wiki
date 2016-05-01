@@ -1,3 +1,5 @@
+![Imagem Capa](https://raw.githubusercontent.com/BeholderDEV/nya-chan/master/img/nyarl.jpg)
+
 ### Nya Chan
  * [Inicio](https://github.com/BeholderDEV/nya-chan/wiki)
  * [Politicas de Uso](https://github.com/BeholderDEV/nya-chan/wiki/Pol%C3%ADticas-de-Uso)
