@@ -2,13 +2,13 @@
 
 | Funcionalidade| Atalho        |
 | ------------- |:---------------:|
-| Próxima Página      | N  |
-| Pagina Anterior      | B |
-| Ativar Atualização Automática     | A |
-| Resposta Rápida    | Q |
-| Atualizar     | R |
-| Ativar BookMark à _thread_    | W |
-| Modo Catálogo  | C |
+| Próxima Página      | <kbd>N</kbd>  |
+| Pagina Anterior      | <kbd>B</kbd> |
+| Ativar Atualização Automática     | <kbd>A</kbd> |
+| Resposta Rápida    | <kbd>Q</kbd> |
+| Atualizar     | <kbd>R</kbd> |
+| Ativar BookMark à _thread_    | <kbd>W</kbd> |
+| Modo Catálogo  | <kbd>C</kbd> |
 
 ## Poderes de Administrador
 
