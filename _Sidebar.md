@@ -7,6 +7,7 @@
  * [Descrição Geral do Produto](https://github.com/BeholderDEV/nya-chan/wiki/2---Descri%C3%A7%C3%A3o-Geral-do-Produto)
  * [Especificação de Requisitos](https://github.com/BeholderDEV/nya-chan/wiki/3---Especifica%C3%A7%C3%A3o-de-Requisitos)
 
+### Detalhes 
  * [Apêndice](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice)
 
  
