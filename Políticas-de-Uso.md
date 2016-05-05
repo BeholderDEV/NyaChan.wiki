@@ -14,12 +14,12 @@
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_)
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_) entre as boards (_flood_)
  * A qualidade das postagens é de extrema importância para a comunidade, encorajamos os contribuidores a prover imagens em alta qualidade e comentários informativos
- * Submeter conteúdos falsos ou abusar do sistema de report pode resultar em banimento
- * Responder a uma _thread_ dizendo que você reportou um post não é permitido
+ * Submeter conteúdos falsos ou abusar do sistema de denúncia pode resultar em banimento
+ * Responder a uma _thread_ dizendo que você denúnciou um post não é permitido
  * Reclamar do __NyaChan__ ou de suas políticas de uso também pode ser motivo de banimento
  * Tentativas de burlar o banimento pode resultar em banimento permanente
  * Não é permitido nenhum tipo de _span_ ou _flood_
  * Não é permitido nenhum tipo de propaganda
  * Não é permitido passar-se por um administrador
  * Não é permitido o uso de _scrapers_, _bots_ ou qualquer outro tipo de postagem automática.
- * Os usuários não devem fazer postagens por _proxies_, VPNs ou Tor
+ * Não é permitido fazer postagens por _proxies_, VPNs ou Tor
