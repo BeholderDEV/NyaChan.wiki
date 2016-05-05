@@ -19,18 +19,18 @@
 
 ## Tags
 
-| Nome   | Descrição            |
-| -------|----------------------|
-| a      | Anime & Manga        |
-| b      | Random               |
-| c      | Comics & Cartoons    |
-| g      | Gif & Webm           |
-| h      | History & Humanities |
-| m      | Music                |
-| p      | Politically Incorrect|
-| t      | Technology           |
-| tv     | Television & Film    |
-| v      | Video Games          |
+| Nome   | Descrição                      |
+| -------|--------------------------------|
+| a      | Anime & Mánga                  |
+| b      | Aleatório                      |
+| c      | Quadrinhos & Desenhos Animados |
+| g      | Gif & Webm                     |
+| h      | História e Humanas             |
+| m      | Musica                         |
+| p      | Politicamente Incorreto        |
+| t      | Tecnologia                     |
+| tv     | Televisão & Filme              |
+| v      | Vídeo Games                    |
 
 
 ## Glossário
