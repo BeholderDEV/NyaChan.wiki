@@ -11,7 +11,7 @@ Tendo em vista a popularidade e potencial dos _imageboards_, e que a maioria dos
 Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como público-alvo tanto usuários inexperientes quanto experientes de _imageboards_ que desejam participar de discussões em torno de temas em comum em uma abordagem mais moderna do Futaba Channel. Os aprimoramentos propostos estão baseados primeiramente em mudanças do _layout_, adição de novas funcionalidades e um sistema de divisão de temas por _tags_, permitindo que as discussões possam ser categorizadas em mais do que um tema .
 
 ## 2.2 Stakeholder
-* Desenvolvedores: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado em comparação aos existentes
+* Desenvolvedores: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado e funcionalidades novas em comparação aos existentes
 * Usuários: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes
 
 ## 2.3 Usuários
