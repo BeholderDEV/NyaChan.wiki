@@ -1,4 +1,4 @@
-![Imagem Capa](https://raw.githubusercontent.com/BeholderDEV/nya-chan/master/img/nyarl.jpg)
+![Imagem Capa](http://orig14.deviantart.net/6459/f/2013/055/2/a/nyaruko_san_chibi_full_by_alb1183-d5w270x.png)
 
 ### Nya Chan
  * [Inicio](https://github.com/BeholderDEV/nya-chan/wiki)
