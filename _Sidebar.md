@@ -1,6 +1,6 @@
 ![Imagem Capa](https://github.com/BeholderDEV/nya-chan/blob/master/img/chibi.png?raw=true)
 
-### Nya Chan
+## Nya Chan
  * [Inicio](https://github.com/BeholderDEV/nya-chan/wiki)
  * [Politicas de Uso](https://github.com/BeholderDEV/nya-chan/wiki/Pol%C3%ADticas-de-Uso)
 
