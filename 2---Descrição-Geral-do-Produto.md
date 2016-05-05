@@ -13,21 +13,23 @@ Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como públi
 ## 2.2 Stakeholder
 
 ## 2.3 Usuários
-Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos.
+Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes.
 
 
 ## 2.4 Benefícios do produto
- 1. _Layout_ moderno e responsivo, evoluindo a concepção de _layout_ atual das _imageboards_
+ * _Layout_ moderno e responsivo, evoluindo a concepção de _layout_ atual de _imageboards_
  * Sistema de _Tags_ para Facilitar o agrupamento de discussões em torno de determinados temas
  * Sistema de Album e agrupamento de imagens, que permitirá a postagem de mais de uma foto por _thread_, sem poluir a pagina
 
 ## 2.5 Escopo do Produto
- * Seção com as principais abas ( _tags_ | assuntos )
- * Cada aba contará com uma página mostrando suas _threads_ ativas
- * As _threads_ podem ser vistas em modo catálogo ou linear
- * Cada _Thread_ tem uma página onde o usuário poderá ver os comentários e discussões assim como responder a _Thread_
+ * Seção com as principais abas ( _tags_ | assuntos ), ao qual serve como página inicial
+ * Cada aba contará com uma página mostrando suas _threads_ ativas. As _threads_ podem ser vistas em modo catálogo, onde cada _thread_ ficará lado a lado mostrando apenas a primeira postagem de forma reduzida, ou linear, onde cada _thread_ será ordenada de maneira linear na vertical e dividida por páginas, mostrando a primeira postagem e a últimas cinco postagens.
+ * Cada _Thread_ possui uma página onde o usuário poderá ver os comentários e discussões, assim como responder a _Thread_
+ * Seção de cadastramento de usuários
+ * Seção de configurações para usuários
+ * Seção de gerenciamento do site para administradores
 
 ## 2.6 Limitações do produto
  * Limite de número de _threads_, tamanho de imagens e arquivos, além do número de usuários simultâneos na aplicação, visto o limite de armazenamento e memória do servidor que será utilizado
- * As _threads_ fechadas serão armazenadas por duas semanas, e depois deletadas
- * O serviço rodará nos navegadores Chrome(30), Firefox(25), Opera(12)
+ * As _threads_ fechadas serão armazenadas por duas semanas, e depois deverão ser deletadas
+ * O sistema terá como principais navegadores suportados: Chrome(30), Firefox(25) e Opera(12)
