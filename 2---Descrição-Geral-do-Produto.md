@@ -13,8 +13,11 @@ Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como públi
 ## 2.2 Stakeholder
 
 ## 2.3 Usuários
-Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes.
+**Público-alvo geral**: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes. Os usuário do site serão divididos em três grupos:
 
+ * **Administrador**: Gerenciará o site com objetivo de mantê-lo em ordem e dentro das regras de uso estabelecidas
+ * **Usuário anônimo**: Poderá postar threads e comentários sem restrições
+ * **Usuário cadastrado**: Detém os mesmos privilégios de usuário anônimo, possuindo funcionalidades adicionais, tais como possibilidade de alterar o tema do site e marcar _threads_ e comentários
 
 ## 2.4 Benefícios do produto
  * _Layout_ moderno e responsivo, evoluindo a concepção de _layout_ atual de _imageboards_
