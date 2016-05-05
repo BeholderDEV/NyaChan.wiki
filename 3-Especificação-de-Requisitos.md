@@ -18,6 +18,7 @@
  * O _software_ deve permitir ao usuário cadastrado modificar o tema do site (CSS ou temas prontos)
  * O _software_ deve permitir a distinção entre usuários e usuários com poderes de admistrador conforme o [anexo](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#poderes-de-administrador)
  * O _software_ deve ser capaz de interpretar a linguagem Markdown dentro de comentários de usuários
+ * O _software_ deve permitir a criação de enquetes no momento de criação de _threads_. Cada _thread_ poderá ter exclusivamente apenas uma enquete, ao qual ficará junta a sua postagem inicial
 
 ## 3.2 Requisitos Não Funcionais
  1. O _software_ deve executar nos navegadores Chrome(30), Firefox(25), Opera(12)
