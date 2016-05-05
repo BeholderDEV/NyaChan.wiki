@@ -35,8 +35,11 @@
 
 ## Glossário
 
-__Banimento__:
-
-__Thread__:
-
-__Tag__:
+ * __Banimento__: Impedir o uso do site para um usuário durante determinado tempo.
+ * __Thread__: Tópico com uma página, onde são agrupados comentários e imagens
+ * __Tag__: Categoria na qual os temas se dividem.
+ * __Spam__:  Algum tipo de postagem repetitiva
+ * __Flood__: Várias postagens seguidas
+ * __Imageboard__: Site com foco em discussões em torno de imagens e textos
+ * __BookMark__: Marcador (Marca páginas)
+ * __Raid__: Chamada para uma ação organizada em grupo, com a intenção de prejudicar alguma entidade
