@@ -21,7 +21,7 @@
 
 | Nome   | Descrição                      |
 | -------|--------------------------------|
-| a      | Anime & Mánga                  |
+| a      | Anime & Mangá                  |
 | b      | Aleatório                      |
 | c      | Quadrinhos & Desenhos Animados |
 | g      | Gif & Webm                     |
