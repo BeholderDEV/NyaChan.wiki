@@ -32,4 +32,4 @@ Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobr
 ## 2.6 Limitações do produto
  * Limite de número de _threads_, tamanho de imagens e arquivos, além do número de usuários simultâneos na aplicação, visto o limite de armazenamento e memória do servidor que será utilizado
  * As _threads_ fechadas serão armazenadas por duas semanas, e depois deverão ser deletadas
- * O sistema terá como principais navegadores suportados: Chrome(30), Firefox(25) e Opera(12)
+ * O _software_ terá como principais navegadores suportados: Chrome(30), Firefox(25) e Opera(12)
