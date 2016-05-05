@@ -6,18 +6,16 @@
   * Insultos
   * Racismo
   * Respostas fora de tópico
-  * Comentários Desnecessários
   * Respostas com imagens muito grandes
   * Texto Indecifrável
   * Imagens Antropomórficas ou Grotescas
-  * Postar numero de GETs (?)
   * Pedofilia
  * Não é permitido postar ou requisitar informação pessoal
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_)
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_) entre as boards (_flood_)
  * A qualidade das postagens é de extrema importância para a comunidade, encorajamos os contribuidores a prover imagens em alta qualidade e comentários informativos
  * Submeter conteúdos falsos ou abusar do sistema de report pode resultar em banimento
- * Responder a uma _thread_ dizendo que você à reportou ou "zuou" algum post, também não é permitido
+ * Responder a uma _thread_ dizendo que você reportou um post não é permitido
  * Reclamar do __NyaChan__ ou de suas políticas de uso também pode ser motivo de banimento
  * Tentativas de burlar o banimento pode resultar em banimento permanente
  * Não é permitido nenhum tipo de _span_ ou _flood_
