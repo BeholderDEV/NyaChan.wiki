@@ -2,8 +2,8 @@
 
 | Funcionalidade| Atalho        |
 | ------------- |:---------------:|
-| Próxima Página/_Thread_      | <kbd>N</kbd>  |
-| Pagina/_Thread_ Anterior      | <kbd>B</kbd> |
+| Próxima Página / _Thread_      | <kbd>N</kbd>  |
+| Pagina / _Thread_ Anterior      | <kbd>B</kbd> |
 | Ativar Atualização Automática     | <kbd>A</kbd> |
 | Resposta Rápida    | <kbd>Q</kbd> |
 | Atualizar     | <kbd>R</kbd> |
