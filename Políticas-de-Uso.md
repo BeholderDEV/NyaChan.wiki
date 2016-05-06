@@ -23,3 +23,7 @@
  * Não é permitido passar-se por um administrador
  * Não é permitido o uso de _scrapers_, _bots_ ou qualquer outro tipo de postagem automática.
  * Não é permitido fazer postagens por _proxies_, VPNs ou Tor
+
+##Banimento
+
+![banimento](https://github.com/BeholderDEV/nya-chan/blob/master/img/ban.gif)
