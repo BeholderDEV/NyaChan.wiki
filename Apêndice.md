@@ -25,7 +25,7 @@
 | b      | Aleatório                      |
 | c      | Quadrinhos & Desenhos Animados |
 | g      | Gif & Webm                     |
-| h      | História e Humanas             |
+| h      | História e Ciências Humanas    |
 | m      | Musica                         |
 | p      | Politicamente Incorreto        |
 | t      | Tecnologia                     |
