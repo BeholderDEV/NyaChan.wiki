@@ -25,3 +25,4 @@
  * Não é permitido fazer postagens por _proxies_, VPNs ou Tor
 
 ##Banimento
+O descumprimento das __Politicas de Uso__ podem resultar em banimento do usuário, por um tempo a ser definido pelo administrador.
