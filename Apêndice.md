@@ -26,10 +26,10 @@
 | c      | Quadrinhos & Desenhos Animados |
 | g      | Gif & Webm                     |
 | h      | História e Ciências Humanas    |
-| m      | Musica                         |
+| m      | Música                         |
 | p      | Politicamente Incorreto        |
 | t      | Tecnologia                     |
-| tv     | Televisão & Filme              |
+| tv     | Televisão & Filmes             |
 | v      | Vídeo Games                    |
 
 
