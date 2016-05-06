@@ -2,14 +2,12 @@
  * Não é permitido o acesso aos conteúdos do site, para menores de 18 anos
  * As ideias expressadas na _tag_ __/b__ não representam de maneira alguma os ideais dos desenvolvedores do site.
  * Não é permitida a postagem dos seguintes conteúdos fora do __/b__:
-  * Trolagens
   * Insultos
   * Racismo
   * Respostas fora de tópico
   * Respostas com imagens muito grandes
   * Texto Indecifrável
   * Imagens Antropomórficas ou Grotescas
-  * Pedofilia
  * Não é permitido postar ou requisitar informação pessoal
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_)
  * Não é permitido postar ou requisitar chamadas de invasão (_raids_) entre as boards (_flood_)
