@@ -1,6 +1,6 @@
 ## 3.1 Requisitos Funcionais
  1. O _software_ deve dividir e exibir as _threads_ de acordo com suas _tags_, sendo que cada _tag_ contará com um subdomínio do site
- * O _software_ deve exibir as _threads_ de uma _tag_ nos formatos, lista (uma _thread_ abaixo da outra) e catalogo (lado a lado), no qual o usuário poderá acessar a _thread_
+ * O _software_ deve exibir as _threads_ de uma _tag_ nos formatos, lista (uma _thread_ abaixo da outra) e catálogo (lado a lado), no qual o usuário poderá acessar a _thread_
  * O _software_ deve criar uma página para cada _thread_, com seus dados (imagens e comentários) linearmente
  * O _software_ deve conter atalhos de teclado para as ações de usuário conforme a [tabela](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tabela-de-atalhos)
  * O _software_ deve contar com um sistema de busca e filtragem entre as _threads_ de cada _tag_, onde haverá um campo de texto acima da página principal de cada _tag_ onde o usuário poderá digitar as palavras-chave que deseja que estejam na primeira postagem da thread. O _software_ deverá retornar todas as _threads_ que estão de acordo com a busca do usuário
