@@ -25,5 +25,3 @@
  * Não é permitido fazer postagens por _proxies_, VPNs ou Tor
 
 ##Banimento
-
-![banimento](https://github.com/BeholderDEV/nya-chan/blob/master/img/ban.gif)
