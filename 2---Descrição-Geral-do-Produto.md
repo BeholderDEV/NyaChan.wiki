@@ -11,20 +11,20 @@ Tendo em vista a popularidade e potencial dos _imageboards_, e que a maioria dos
 Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como público-alvo tanto usuários inexperientes quanto experientes de _imageboards_ que desejam participar de discussões em torno de temas em comum em uma abordagem mais moderna do Futaba Channel. Os aprimoramentos propostos estão baseados primeiramente em mudanças do _layout_, adição de novas funcionalidades e um sistema de divisão de temas por _tags_, permitindo que as discussões possam ser categorizadas em mais do que um tema .
 
 ## 2.2 Stakeholders
-* Desenvolvedores: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado e funcionalidades novas em comparação aos existentes
-* Usuários: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes
+* __Desenvolvedores__: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado e funcionalidades novas em comparação aos existentes
+* __Usuários__: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes
 
 ## 2.3 Usuários
-**Público-alvo geral**: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes. Os usuário do site serão divididos em três grupos:
+__Público-alvo geral__: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes. Os usuário do site serão divididos em três grupos:
 
- * **Administrador**: Gerenciará o site com objetivo de mantê-lo em ordem e dentro das regras de uso estabelecidas
- * **Usuário anônimo**: Poderá postar threads e comentários sem restrições
- * **Usuário cadastrado**: Detém os mesmos privilégios do usuário anônimo, possuindo funcionalidades adicionais, tais como marcar _threads_ e comentários
+ * __Administrador__: Gerenciará o site com objetivo de mantê-lo em ordem e dentro das regras de uso estabelecidas
+ * __Usuário anônimo__: Poderá postar threads e comentários sem restrições
+ * __Usuário cadastrado__: Detém os mesmos privilégios do usuário anônimo, possuindo funcionalidades adicionais, tais como marcar _threads_ e comentários
 
 ## 2.4 Benefícios do produto
  * _Layout_ moderno e responsivo, evoluindo a concepção de _layout_ atual de _imageboards_
  * Sistema de _Tags_ para Facilitar o agrupamento de discussões em torno de determinados temas
- * Sistema de Album e agrupamento de imagens, que permitirá a postagem de mais de uma foto por _thread_, sem poluir a pagina
+ * Sistema de álbum e agrupamento de imagens, que permitirá a postagem de mais de uma foto por _thread_, sem poluir a pagina
 
 ## 2.5 Escopo do Produto
  * Seção com as principais abas ( _tags_ | assuntos ), ao qual serve como página inicial
