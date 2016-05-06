@@ -29,7 +29,7 @@ Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como públi
 ## 2.5 Escopo do Produto
  * Seção com as principais abas ( _tags_ | assuntos ), ao qual serve como página inicial
  * Cada aba contará com uma página mostrando suas _threads_ ativas. As _threads_ podem ser vistas em modo catálogo, onde cada _thread_ ficará lado a lado mostrando apenas a primeira postagem de forma reduzida, ou linear, onde cada _thread_ será ordenada de maneira linear na vertical e dividida por páginas, mostrando a primeira postagem e os últimos cinco comentários.
- * Cada _Thread_ possui uma página onde o usuário poderá ver todos os comentários e discussões da _Thread_, assim como responder a _Thread_
+ * Cada _Thread_ possui uma página onde o usuário poderá ver todos os comentários e discussões, assim como responder a _Thread_
  * Seção de cadastramento de usuários
  * Seção de configurações para usuários
  * Seção de gerenciamento do site para administradores
