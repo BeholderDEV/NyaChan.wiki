@@ -14,7 +14,7 @@
  * A qualidade das postagens é de extrema importância para a comunidade, encorajamos os contribuidores a prover imagens em alta qualidade e comentários informativos
  * Submeter conteúdos falsos ou abusar do sistema de denúncia pode resultar em banimento
  * Responder a uma _thread_ dizendo que você denúnciou um post não é permitido
- * Reclamar do __NyaChan__ ou de suas políticas de uso também pode ser motivo de banimento
+ * Reclamar da __NyaChan__ ou de suas políticas de uso também pode ser motivo de banimento
  * Tentativas de burlar o banimento pode resultar em banimento permanente
  * Não é permitido nenhum tipo de _span_ ou _flood_
  * Não é permitido nenhum tipo de propaganda
