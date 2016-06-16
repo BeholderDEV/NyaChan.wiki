@@ -35,6 +35,7 @@
 
 ## Glossário
 
+ * __Arquivo__: Qualquer arquivo nos seguintes formatos: jpg, gif, png, bmp, webm e pdf.
  * __Banimento__: Impedir o uso do site para um usuário durante determinado tempo.
  * __Thread__: Tópico com uma página, onde são agrupados comentários e imagens
  * __Tag__: Categoria na qual os temas se dividem.
