@@ -7,9 +7,9 @@
  * O _software_ deve permitir a navegação entre as _threads_ a partir da pagina de uma _thread_ através do uso de um atalho ou ao clicar no botão existente na página que realiza a troca de threads
  * O _software_ deve permitir o cadastro de usuário (sendo ele opcional para a maioria das funcionalidades do site)
  * O _software_ deve permitir ao usuário cadastrado, criar uma página de perfil com suas últimas interações no site (_threads_ criadas e comentadas)
- * O _software_ deve permitir ao usuário postar _threads_ definindo sua(s) _tag(s)_ (**obrigatório**) e imagem(ns) (**opcional**) inicial(is)
- * O _software_ deve permitir o _download_ de todas as imagens anexadas ao comentário de um usuário
- * O _software_ deve permitir ao usuário fazer comentários com texto e/ou imagem relacionados a uma _thread_ (o usuário pode utilizar sua identificação ou postar anonimamente)
+ * O _software_ deve permitir ao usuário postar _threads_ definindo sua(s) _tag(s)_ (**obrigatório**) e [arquivo(s)](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#poderes-de-administrador) (**opcional**) inicial(is)
+ * O _software_ deve permitir o _download_ de todas os arquivos anexados ao comentário de um usuário
+ * O _software_ deve permitir ao usuário fazer comentários com texto e/ou arquivos relacionados a uma _thread_ (o usuário pode utilizar sua identificação ou postar anonimamente)
  * O _software_ deve conter "comandos" que quando digitados em um comentário, realizam ações sobre o texto (_spoiler_ e citação)
  * O _software_ deve permitir citar outros comentários a partir de um identificador único de cada comentário
  * O _software_ deve permitir ao usuário marcar uma parte do comentário ou imagem como _spoiler_, escondendo-a, e para visualizar o conteúdo é necessário ao leitor efetuar determinada ação com o mouse
