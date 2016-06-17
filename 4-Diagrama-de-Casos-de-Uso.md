@@ -73,5 +73,9 @@
 ### Cenário de Exceção
 * No passo 4, o usuário seleciona o botão __Report__ sem ter preenchido corretamente o _captcha_. O sistema exibe um alerta de erro
 
+## UC.07 - Cadastrar
+### Cenário Principal
+1. Usuário seleciona o botão __Sign Up__ no cabeçalho do sistema
+
 
 ![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
