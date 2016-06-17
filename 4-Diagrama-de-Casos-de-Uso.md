@@ -28,6 +28,50 @@
 1. Usuário seleciona o botão __Responder Thread__ existente no cabeçalho do sistema ou no post inicial da _thread_
 * Sistema exibe um _modal_ para o usuário com os seguintes campos: Name; Comment; área para _upload_ de arquivos; e validação de _captcha_
 * Usuário obrigatoriamente preenche o _captcha_ e realiza o _upload_ de um arquivo ou o preenchimento do campo Comment
+* Usuário seleciona o botão __Post__
+* Sistema adiciona o novo comentário à _thread_
+
+### Cenário Alternativo
+* No passo 1, o usuário seleciona diretamente o id de um comentário existente, passando para o passo 2 com o id do comentário selecionado já preenchido dentro do campo Comment do modal
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação do _post_
+
+### Cenário de Exceção
+* No passo 4, o usuário seleciona o botão __Post__ sem ter preenchido corretamente algum dos campos obrigatórios. O sistema exibe um alerta nos campos que não foram preenchidos corretamente
+
+## UC.04 - Baixar Arquivos de uma _Thread_
+### Cenário Principal
+1. Usuário sobrepõe o ponteiro do mouse sob o arquivo que deseja baixar
+* Sistema exibe um ícone de _download_ no canto inferior direito do arquivo
+* Usuário clica no ícone
+* Sistema envia o arquivo no formato original caso seja um arquivo, ou em formato __.zip__ caso seja um lote de arquivos 
+
+### Cenário de Exceção
+* No passo 4, o sistema envia uma mensagem de erro caso o arquivo já tenha sido deletado
+
+## UC.05 - Alterar CSS
+### Cenário Principal
+1. Usuário seleciona o botão __Opções__ no cabeçalho do sistema ou o ícone __Alterar CSS__ existente no perfil de usuário
+* Sistema exibe um modal com campo de texto para inserir o código CSS
+* Usuário preenche o campo
+* Usuário seleciona o botão __Save__
+* Sistema adiciona o CSS inserido às páginas do sistema
+
+### Cenário Alternativo
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação da _thread_
+
+## UC.06 - Denunciar Postagens
+### Cenário Principal
+1. Usuário seleciona o ícone ao lado do id do _post_
+* Sistema exibe um modal com campo de _captcha_
+* Usuário soluciona o _captcha_
+* Usuário seleciona o botão __Report__
+* Sistema notifica os administradores e salva a denúncia na lista de denúncias
+ 
+### Cenário Alternativo
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação da _thread_
+
+### Cenário de Exceção
+* No passo 4, o usuário seleciona o botão __Report__ sem ter preenchido corretamente o _captcha_. O sistema exibe um alerta de erro
 
 
 ![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
