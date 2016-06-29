@@ -12,7 +12,7 @@
 ## UC.02 - Criar _Thread_
 ### Cenário Principal
 1. Usuário seleciona o botão __New Thread__ existente no cabeçalho do sistema
-* Sistema apresenta um _modal_ para o usuário com os seguintes campos: Subject; Comment; área para _upload_ de arquivos; seleção de _tags_; e validação de _captcha_
+* Sistema apresenta uma _modal_ para o usuário com os seguintes campos: Subject; Comment; área para _upload_ de arquivos; seleção de _tags_; e validação de _captcha_
 * Usuário obrigatoriamente preenche as _tags_, o _captcha_ e realiza o _upload_ de um arquivo ou o preenchimento de um dos campos de texto (Subject, Comment)
 * Usuário seleciona o botão __Post__
 * Sistema adiciona a _thread_ criada ao grupo de _threads_ ativas nas _tags_ selecionadas
@@ -76,6 +76,19 @@
 ## UC.07 - Cadastrar
 ### Cenário Principal
 1. Usuário seleciona o botão __Sign Up__ no cabeçalho do sistema
+* Sistema exibe um _modal_ com os seguintes campos para serem preenchidos: Login, Password, e-mail e área para realizar o _upload_ de imagem de perfil
+* Usuário preenche os campos e opcionalmente escolhe e realiza o _upload_ da imagem de perfil
+* Usuário seleciona o botão __Enter__
+* Sistema valida os campos preenchidos e efetua o cadastro
 
+### Cenário Alternativo
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar o cadastro de usuário
+
+### Cenário de Exceção
+* No passo 4, o usuário seleciona o botão __Enter__ sem ter preenchido corretamente os campos. O sistema exibe um alerta de erro
+
+## UC.08 - Alterar Configurações
+### Cenário Principal
+1. 
 
 ![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
