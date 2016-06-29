@@ -87,7 +87,10 @@
 ### Cenário de Exceção
 * No passo 4, o usuário seleciona o botão __Enter__ sem ter preenchido corretamente os campos. O sistema exibe um alerta de erro
 
-## UC.08 - Alterar Configurações (Mais opções de configurações precisam ser elaboradas)
+## UC.08 - Alterar Configurações 
+
+__(Mais opções de configurações precisam ser elaboradas)__
+
 ### Cenário Principal
 1. Usuário cadastrado clica em seu nome de usuário no cabeçalho do sistema para acessar seu perfil
 * Sistema exibe a pagina de perfil
