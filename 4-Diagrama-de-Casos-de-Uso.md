@@ -89,8 +89,8 @@
 
 ## UC.08 - Alterar Configurações (Mais opções de configurações precisam ser elaboradas)
 ### Cenário Principal
-1. Usuário clica em seu nome de usuário no cabeçalho do sistema para acessar seu perfil
-* Sistema exibe a pagina de perfil com opções de visualizar _threads_ marcadas e gerenciar o perfil
+1. Usuário cadastrado clica em seu nome de usuário no cabeçalho do sistema para acessar seu perfil
+* Sistema exibe a pagina de perfil
 * Usuário aperta o ícone de alteração de configurações
 * Sistema exibe uma tela para alteração de configurações, incluindo alteração de senha e nome de usuário.
 * Usuário preenche os campos que deseja alterar
@@ -98,17 +98,34 @@
 * Sistema valida as alterações realizadas
 
 ### Cenário de Exceção
-* No passo 6, o usuário seleciona o botão __Alterar__ sem ter preenchido corretamente os campos. O sistema exibe um alerta de erro
+* No passo 6, o usuário cadastrado seleciona o botão __Alterar__ sem ter preenchido corretamente os campos. O sistema exibe um alerta de erro
 
 ## UC.09 - Marcar _Threads_ para Visualização
 ### Cenário Principal
-1. Usuário localiza a _thread_ que deseja marcar
-* Usuário aperta no ícone de __Marcar para Visualização__ na postagem inicial da _thread_
-* Sistema adiciona a _thread_ na lista de _threads_ visualizadas do usuário
+1. Usuário cadastrado localiza a _thread_ que deseja marcar
+* Usuário cadastrado aperta no ícone de __Marcar para Visualização__ na postagem inicial da _thread_
+* Sistema adiciona a _thread_ na lista de _threads_ visualizadas do usuário cadastrado
 
 ## UC.10 - Gerenciar Notificações
 ### Cenário Principal
-1. 
+1. Usuário cadastrado clica em seu nome de usuário no cabeçalho do sistema para acessar seu perfil
+* Sistema exibe a pagina de perfil
+* Usuário cadastrado 
 
+## UC.11 - Receber Notificações
+### Cenário Principal
+1.
+
+## UC.12 - Deletar postagens
+### Cenário Principal
+1.
+
+## UC.13 - Banir Usuários
+### Cenário Principal
+1.
+
+## UC.14 - Gerenciar _Tags_
+### Cenário Principal
+1.
 
 ![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
