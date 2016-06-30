@@ -8,7 +8,10 @@ A maioria dos _imageboards_ tem sua estrutura, funcionalidades e _layout_ basead
 Tendo em vista a popularidade e potencial dos _imageboards_, e que a maioria dos _imageboards_ mais populares ainda possuem um _layout_ e estilo fortemente similares ao Futaba Channel, torna-se viável o aprimoramento de tais conceitos em busca de uma abordagem mais moderna e que possa melhorar a experiência de UX (usabilidade do usuário).
 
 
-Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como público-alvo tanto usuários inexperientes quanto experientes de _imageboards_ que desejam participar de discussões em torno de temas em comum em uma abordagem mais moderna do Futaba Channel. Os aprimoramentos propostos estão baseados primeiramente em mudanças do _layout_, adição de novas funcionalidades e um sistema de divisão de temas por _tags_, permitindo que as discussões possam ser categorizadas em mais do que um tema .
+Este projeto tem como objetivo desenvolver um _imageboard_ que tenha como público-alvo tanto usuários inexperientes quanto experientes de _imageboards_ que desejam participar de discussões em torno de temas em comum em uma abordagem mais moderna do Futaba Channel. Os aprimoramentos propostos estão baseados primeiramente em mudanças do _layout_, adição de novas funcionalidades tendo como foco um sistema de divisão de temas por _tags_, permitindo que as discussões possam ser categorizadas em mais do que um tema.
+
+As mudanças propostas no _layout_ tem como objetivo proporcionar além da responsividade, uma usabilidade que preza pela utilização de princípios modernos de _web design_ que permitem uma maior interação entre o usuário e a interface do sistema.
+
 
 ## 2.2 Stakeholders
 * __Desenvolvedores__: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado e funcionalidades novas em comparação aos existentes
