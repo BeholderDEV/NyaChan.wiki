@@ -1,3 +1,5 @@
+![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
+
 ## UC.01 - Navegar Pelas Boards
 ### Cenário Principal
 1. Sistemas apresenta as _threads_ em destaque e as _tags_ disponíveis
@@ -33,7 +35,6 @@
 
 ### Cenário Alternativo
 * No passo 1, o usuário seleciona diretamente o id de um comentário existente, passando para o passo 2 com o id do comentário selecionado já preenchido dentro do campo Comment do modal
-* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação do _post_
 
 ### Cenário de Exceção
 * No passo 4, o usuário seleciona o botão __Post__ sem ter preenchido corretamente algum dos campos obrigatórios. O sistema exibe um alerta nos campos que não foram preenchidos corretamente
@@ -109,26 +110,60 @@ __(Mais opções de configurações precisam ser elaboradas)__
 * Usuário cadastrado aperta no ícone de __Marcar para Visualização__ na postagem inicial da _thread_
 * Sistema adiciona a _thread_ na lista de _threads_ visualizadas do usuário cadastrado
 
+### Cenário Alternativo
+1. Usuário cria uma _thread
+* Sistema adiciona a _thread_ na lista de _threads_ visualizadas do usuário cadastrado
+
 ## UC.10 - Gerenciar Notificações
 ### Cenário Principal
 1. Usuário cadastrado clica em seu nome de usuário no cabeçalho do sistema para acessar seu perfil
 * Sistema exibe a pagina de perfil
-* Usuário cadastrado 
+* Usuário cadastrado seleciona o ícone __Gerenciar Notificações__
+* Sistema exibe uma tela com opções de retirar _threads_ marcadas de sua lista ou apenas silenciar o envio de notificações de determinada _thread_
+* Usuário cadastrado seleciona a _thread_ da lista e a opção que deseja efetuar
+* Sistema salva a alteração realizada
 
 ## UC.11 - Receber Notificações
 ### Cenário Principal
-1.
+1. Sistema verifica que uma das _threads_ na lista de _threads_ para visualização do usuário cadastrado recebeu uma nova postagem
+* Sistema envia uma notificação para o cabeçalho do usuário cadastrado contendo a informação de qual _thread_ recebeu uma nova postagem, a hora da postagem e um link para a postagem na _thread_. 
+* Usuário cadastrado verifica a notificação em seu cabeçalho, tendo a opção de deletar ou permitir que a notificação permaneça na lista de notificações
+
+### Cenário Alternativo
+* No passo 2, caso já exista uma notificação da mesma _thread_ na lista de notificações do usuário cadastrado, o sistema não envia a nova notificação
+
+### Cenário de Exceção
+* Após o passo 3, o usuário cadastrado que tentar acessar o link de uma postagem da notificação para uma _thread_ fechada que já foi deletada do sistema, receberá uma tela com mensagem de ___thread_ não existente__
+
 
 ## UC.12 - Deletar postagens
 ### Cenário Principal
-1.
+1. Administrador localiza a _thread_ com as postagens que deseja deletar
+* Administrador seleciona as postagens clicando no ícone __Select Post__
+* Administrador aperta o botão __Delete Post__ localizado no rodapé da _thread_ 
+* Sistema deleta as mensagens do servidor
+
+### Cenário Alternativo
+* No passo 2, o administrador seleciona a postagem inicial da _thread_, o que faz com que a _thread_ inteira seja deletada do servidor
 
 ## UC.13 - Banir Usuários
 ### Cenário Principal
-1.
+1. Administrador localiza alguma postagem do usuário que deseja banir
+* Administrador seleciona o ícone __Banir Usuário__ localizado no topo da postagem
+* Sistema exibe uma tela para que seja selecionado o tempo de banimento
+* Administrador escolhe dentro das seguintes opções: 1 dia; 1 semana; 1 ano; Eternamente 
+* Administrador clica no botão __Confirm__
+* Sistema bane o usuário pelo IP, inserindo-o na lista de IPs banidos e assim o impedindo de realizar novas postagens dentro do tempo de banimento
+* Sistema exibe uma mensagem de banimento no topo da postagem que foi selecionada
+
+### Cenário de Exceção
+No passo 5, o administrador seleciona o botão __Confirm__ sem ter selecionado o tempo de banimento, o que faz com que o sistema envie uma mensagem de erro informando que o tempo precisa ser selecionado
 
 ## UC.14 - Gerenciar _Tags_
 ### Cenário Principal
-1.
-
-![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
+1. Administrador localiza a _thread_ que deseja alterar as _tags_
+* Administrador seleciona o ícone __Change Tags__ localizada na postagem inicial da _thread_
+* Sistema exibe uma área ao lado da postagem com opções de _tags_ para selecionar
+* Administrador seleciona as _tags_ que considera adequadas para a determinada _thread_
+* Administrador seleciona o botão __Confim__
+* Sistema altera as _tags_ da postagem inicial para as novas _tags_ escolhidas pelo administrador
