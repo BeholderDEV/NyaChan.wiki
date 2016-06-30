@@ -58,7 +58,7 @@
 * Sistema adiciona o CSS inserido às páginas do sistema
 
 ### Cenário Alternativo
-* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação da _thread_
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou clica fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação da _thread_
 
 ## UC.06 - Denunciar Postagens
 ### Cenário Principal
@@ -69,7 +69,7 @@
 * Sistema notifica os administradores e salva a denúncia na lista de denúncias
  
 ### Cenário Alternativo
-* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a criação da _thread_
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou clica fora do modal, o que faz com que o sistema feche o _modal_ sem realizar a denúncia
 
 ### Cenário de Exceção
 * No passo 4, o usuário seleciona o botão __Report__ sem ter preenchido corretamente o _captcha_. O sistema exibe um alerta de erro
@@ -83,7 +83,7 @@
 * Sistema valida os campos preenchidos e efetua o cadastro
 
 ### Cenário Alternativo
-* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou aberta fora do modal, o que faz com que o sistema feche o _modal_ sem realizar o cadastro de usuário
+* No passo 3 ou 4, o usuário seleciona o botão __Close__ ou clica fora do modal, o que faz com que o sistema feche o _modal_ sem realizar o cadastro de usuário
 
 ### Cenário de Exceção
 * No passo 4, o usuário seleciona o botão __Enter__ sem ter preenchido corretamente os campos. O sistema exibe um alerta de erro
