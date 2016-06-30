@@ -31,8 +31,9 @@
  * O _software_ deve ter seu banco de dados gerenciado pelo __MongoDB__
  * O _software_ deve ter seu servidor implementado utilizando __Node.js__
  * O _software_ deve ter sua interface implementada utilizando __AngularJS__
+
 ### Segurança
- * O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão __SHA2__
+ 1. O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão __SHA2__
  * O _software_ deve validar as postagens dos usuários através do __reCAPTCHA__
 
 ## 3.3 Regras de Negócios
