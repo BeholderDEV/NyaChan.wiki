@@ -1,4 +1,4 @@
-![Imagem Capa](https://github.com/BeholderDEV/nya-chan/blob/master/img/chibi.png?raw=true)
+![Imagem Capa](https://raw.githubusercontent.com/BeholderDEV/NyaChan/master/documentation/misc/chibi.png)
 
 ## NyaChan
  * [Inicio](https://github.com/BeholderDEV/nya-chan/wiki)
