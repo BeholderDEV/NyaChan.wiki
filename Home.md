@@ -8,4 +8,4 @@ Nyaruko é a sua versão do anime [Haiyore Nyaruko-san](https://en.wikipedia.org
 
 
 
-![nyaruko](https://github.com/BeholderDEV/nya-chan/blob/master/img/anime.jpg?raw=true)
+![nyaruko](https://github.com/BeholderDEV/NyaChan/blob/master/documentation/misc/anime.jpg)
