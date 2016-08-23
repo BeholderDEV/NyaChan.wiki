@@ -8,7 +8,9 @@
  1. [Introdução](https://github.com/BeholderDEV/nya-chan/wiki/1---Introdu%C3%A7%C3%A3o)
  * [Descrição Geral do Produto](https://github.com/BeholderDEV/nya-chan/wiki/2---Descri%C3%A7%C3%A3o-Geral-do-Produto)
  * [Especificação de Requisitos](https://github.com/BeholderDEV/nya-chan/wiki/3-Especifica%C3%A7%C3%A3o-de-Requisitos)
- * [Diagrama de Casos de Uso](https://github.com/BeholderDEV/nya-chan/wiki/4-Diagrama-de-Casos-de-Uso)
+ * Diagramas 
+  * [Casos de Uso](https://github.com/BeholderDEV/nya-chan/wiki/4.1-Diagrama-de-Casos-de-Uso)
+  * [Classes](https://github.com/BeholderDEV/NyaChan/wiki/4.2-Diagrama-de-Classes)
 
 ### Detalhes 
  * [Apêndice](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice)
