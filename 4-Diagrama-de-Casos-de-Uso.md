@@ -1,4 +1,4 @@
-![](https://github.com/BeholderDEV/nya-chan/blob/master/img/casoDeUso.png?raw=true) 
+![](https://github.com/BeholderDEV/NyaChan/blob/master/documentation/Diagramas/casoDeUso.png) 
 
 ## UC.01 - Navegar Pelas Boards
 ### Cenário Principal
