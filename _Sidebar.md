@@ -11,6 +11,7 @@
  * Diagramas 
   * [Casos de Uso](https://github.com/BeholderDEV/nya-chan/wiki/4.1-Diagrama-de-Casos-de-Uso)
   * [Classes](https://github.com/BeholderDEV/NyaChan/wiki/4.2-Diagrama-de-Classes)
+  * [Estados] (https://github.com/BeholderDEV/NyaChan/wiki/4.3-Diagrama-de-Estados)
 
 ### Detalhes 
  * [Apêndice](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice)
