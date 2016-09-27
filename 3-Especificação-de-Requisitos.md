@@ -13,8 +13,8 @@
  * O _software_ deve permitir ao usuário marcar uma parte do comentário ou imagem como _spoiler_, escondendo-a, e para visualizar o conteúdo é necessário ao leitor efetuar determinada ação com o mouse
  * O _software_ deve permitir marcar parte de um comentário como citação
  * O _software_ deve permitir ao usuário cadastrado receber notificações das _threads_ marcadas
- * O _software_ deve permitir ao usuário modificar o tema do site (CSS ou temas prontos)
- * O _software_ deve permitir a distinção entre usuários e usuários com poderes de admistrador conforme o [anexo](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#poderes-de-administrador)
+ * O _software_ deve permitir ao usuário modificar o tema do site
+ * O _software_ deve permitir a distinção entre usuários e usuários com poderes de administrador conforme o [anexo](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#poderes-de-administrador)
  * O _software_ deve ser capaz de interpretar a linguagem Markdown dentro de comentários de usuários
  * O _software_ deve permitir a criação de enquetes no momento de criação de _threads_.
  * O _software_ deve contar com um sistema de denúncia nos comentários, no qual o usuário poderá denunciar o comentário para que os administradores possam tomar providências
