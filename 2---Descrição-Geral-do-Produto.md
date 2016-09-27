@@ -11,6 +11,13 @@ As mudanças propostas no _layout_ têm como objetivo proporcionar além da resp
 
 A inclusão de contas para os usuários permitirá, além de portabilidade de configurações entre os ambientes nos quais os usuários acessarão o site, como a possibilidade de definir temas para a interface do site, a utilização de um sistema de notificações que tornará a utilização do sistema ainda mais dinâmica, tendo em vista a criação da possibilidade do usuário "acompanhar" o ciclo de vida de uma _thread_ automaticamente. Para os usuários não cadastrados, as funcionalidades implementadas adicionais são a possibilidade de criar _threads_ com mais de uma imagem, gerar álbuns que podem ser baixados em "lote" e alterar localmente o estilo da interface do sistema.
 
+### Imagens
+#### Futaba Channel
+![](https://raw.githubusercontent.com/BeholderDEV/NyaChan/master/documentation/misc/futaba.PNG)
+
+#### 4Chan
+![](https://raw.githubusercontent.com/BeholderDEV/NyaChan/master/documentation/misc/4chan.PNG)
+
 ## 2.2 Stakeholders
 * __Desenvolvedores__: Os criadores do projeto, que buscam um _imageboard_ com um _layout_ melhorado e funcionalidades novas em comparação aos existentes
 * __Usuários__: Pessoas que querem participar, ler ou buscar imagens a cerca de discussões sobre temas específicos que se enquadrem dentro das [tags] (https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tags) de assuntos existentes
