@@ -1,5 +1,5 @@
 ## 1.1 Objetivos deste documento
-Definir as funções a serem cumpridas pelo __imageboard__ __NyaChan__
+Definir as funções a serem cumpridas pelo _imageboard_ __NyaChan__
 
 
 ## 1.2 Público-alvo
