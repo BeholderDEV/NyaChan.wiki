@@ -9,14 +9,14 @@
  * O _software_ deve permitir o _download_ de todas os arquivos anexados ao comentário de um usuário
  * O _software_ deve permitir ao usuário fazer comentários com texto e/ou arquivos relacionados a uma _thread_
  * O _software_ deve conter "comandos" que quando digitados em um comentário, realizam ações sobre o texto (_spoiler_ e citação)
- * O _software_ deve permitir citar outros comentários a partir de um identificador único de cada comentário
+ * O _software_ deve permitir citar outros comentários a partir de um identificador único (visível) de cada comentário
  * O _software_ deve permitir ao usuário marcar uma parte do comentário ou imagem como _spoiler_, escondendo-a, e para visualizar o conteúdo é necessário ao leitor efetuar determinada ação com o mouse
- * O _software_ deve permitir marcar parte de um comentário como citação, ao qual deverá colorir tal parte do texto
+ * O _software_ deve permitir marcar parte de um comentário como citação
  * O _software_ deve permitir ao usuário cadastrado receber notificações das _threads_ marcadas
  * O _software_ deve permitir ao usuário modificar o tema do site (CSS ou temas prontos)
  * O _software_ deve permitir a distinção entre usuários e usuários com poderes de admistrador conforme o [anexo](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#poderes-de-administrador)
  * O _software_ deve ser capaz de interpretar a linguagem Markdown dentro de comentários de usuários
- * O _software_ deve permitir a criação de enquetes no momento de criação de _threads_. Cada _thread_ poderá ter exclusivamente apenas uma enquete, ao qual ficará junta a sua postagem inicial
+ * O _software_ deve permitir a criação de enquetes no momento de criação de _threads_.
  * O _software_ deve contar com um sistema de denúncia nos comentários, no qual o usuário poderá denunciar o comentário para que os administradores possam tomar providências
 
 
@@ -33,6 +33,7 @@
 ### Usabilidade
  1. O _software_ deve conter atalhos de teclado para as ações de usuário conforme a [tabela](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice#tabela-de-atalhos)
  * O _software_ deve permitir a navegação entre as _threads_ a partir da pagina de uma _thread_ através do uso de um atalho ou ao clicar no botão existente na página que realiza a troca de threads
+ * O _software_ deve colorir citações em comentários
 
 ### Segurança
  1. O _software_ deve armazenar as senhas dos usuários cadastrados, de maneira criptografada utilizando o padrão __SHA2__
@@ -45,3 +46,4 @@
  * O _software_ não deve permitir que usuários banidos façam postagens
  * O _software_ apenas deve permitir postagens do mesmo usuário a cada 30 segundos
  * O usuário pode utilizar sua identificação ou postar anonimamente
+ * O _software_ deve permitir que cada _thread_ tenha exclusivamente apenas uma enquete, ao qual ficará junta a sua postagem inicial
