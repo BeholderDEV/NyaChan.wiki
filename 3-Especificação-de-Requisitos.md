@@ -21,6 +21,8 @@
  * O _software_ deve permitir ao administrador deletar postagens e _threads_
  * O _software_ deve permitir ao administrador banir usuários
  * O _software_ deve permitir ao administrador alterar _tags_
+ * O _software_ deve arquivar _threads_ que atingiram o limite ou foi sobreposta por novas threads
+ * O _software_ deve deletar _threads_ arquivadas que atingiram o limite de tempo de 2 semanas
 
 
 ## 3.2 Requisitos Não Funcionais
@@ -45,7 +47,6 @@
 ## 3.3 Regras de Negócios
  1. O _software_ não deve permitir postagens em _threads_ fechadas
  * O _software_ deve garantir que o usuário marque ao menos uma _tag_ ao abrir uma _thread_
- * O _software_ deve deletar as _threads_ que estiverem armazenadas por mais de duas semanas
  * O _software_ não deve permitir que usuários banidos façam postagens
  * O _software_ apenas deve permitir postagens do mesmo usuário a cada 30 segundos
  * O usuário pode utilizar sua identificação ou postar anonimamente
