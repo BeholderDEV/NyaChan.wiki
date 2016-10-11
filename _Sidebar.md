@@ -15,6 +15,7 @@
   * [Sequencia] (https://github.com/BeholderDEV/NyaChan/wiki/4.4-Diagrama-de-Sequencia)
   * [Matriz de Rastreabilidade](https://github.com/BeholderDEV/NyaChan/wiki/4.5-Matriz-de-Rastreabilidade)
   * [Componentes de Implantação](https://github.com/BeholderDEV/NyaChan/wiki/4.6-Diagrama-de-Componentes-de-Implanta%C3%A7%C3%A3o)
+  * [Banco de Dados](https://github.com/BeholderDEV/NyaChan/wiki/4.7-Diagrama-de-Banco-de-Dados)
 
 ### Detalhes 
  * [Apêndice](https://github.com/BeholderDEV/nya-chan/wiki/Ap%C3%AAndice)
