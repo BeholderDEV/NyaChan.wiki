@@ -1,4 +1,4 @@
- 1. Não submeter, postar, discutir, requisitar ou linkar conteúdos que violem as leis locais ou Brasileiras
+ * Não submeter, postar, discutir, requisitar ou linkar conteúdos que violem as leis locais ou Brasileiras
  * Não é permitido o acesso aos conteúdos do site, para menores de 18 anos
  * As ideias expressadas na _tag_ __/b__ não representam de maneira alguma os ideais dos desenvolvedores do site.
  * Não é permitida a postagem dos seguintes conteúdos fora do __/b__:
@@ -22,6 +22,6 @@
  * Não é permitido o uso de _scrapers_, _bots_ ou qualquer outro tipo de postagem automática.
  * Não é permitido fazer postagens por _proxies_, VPNs ou Tor
 
-##Banimento
+## Banimento
 
 O descumprimento das __Politicas de Uso__ podem resultar em banimento do usuário, por um tempo a ser definido pelo administrador.
